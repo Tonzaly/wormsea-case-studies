@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Platform Capability Matrix — M-Concrete API Gateway</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;500;600;700;800&family=Sarabun:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{--navy:#0B2545;--navy2:#13325c;--teal:#1B998B;--gold:#C9A227;--ink:#1a2433;--muted:#6b7785}
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:#e9edf2;font-family:'Sarabun',sans-serif;display:flex;justify-content:center;padding:40px 16px}
+
+  /* CANVAS 1080×1350 */
+  .card{width:1080px;background:#fff;border-radius:28px;overflow:hidden;
+        box-shadow:0 24px 70px rgba(11,37,69,.22)}
+
+  .head{background:linear-gradient(135deg,var(--navy),var(--navy2));color:#fff;padding:50px 56px 44px;text-align:center}
+  .head .kicker{font-family:'Prompt';font-weight:600;letter-spacing:.18em;text-transform:uppercase;
+        font-size:15px;color:var(--gold)}
+  .head h1{font-family:'Prompt';font-weight:800;font-size:44px;margin-top:10px}
+  .head p{font-size:19px;color:#c2cfde;margin-top:12px}
+
+  .matrix{display:grid;grid-template-columns:1fr 1fr;gap:24px;padding:46px 50px 30px}
+  .cap{background:#f5f8fb;border-radius:20px;padding:30px 28px;border-left:5px solid var(--teal);
+        transition:.2s;position:relative}
+  .cap:nth-child(2n){border-left-color:var(--gold)}
+  .cap .ic{width:62px;height:62px;border-radius:16px;background:var(--navy);color:#fff;
+        display:grid;place-items:center;font-size:30px;margin-bottom:16px}
+  .cap:nth-child(2n) .ic{background:var(--teal)}
+  .cap h3{font-family:'Prompt';font-weight:700;font-size:22px;color:var(--navy);margin-bottom:4px}
+  .cap .en{font-size:13px;color:var(--teal);font-weight:600;letter-spacing:.04em;
+        text-transform:uppercase;margin-bottom:12px}
+  .cap p{font-size:16px;color:var(--muted);line-height:1.55}
+
+  .foot{background:var(--navy);color:#fff;padding:28px 56px;display:flex;
+        justify-content:space-between;align-items:center;margin-top:16px}
+  .foot .tag{font-family:'Prompt';font-weight:700;font-size:21px}
+  .foot .tag b{color:var(--gold)}
+  .foot .brand{font-size:15px;color:#9fb0c4;text-align:right}
+  .foot .brand b{color:#fff;font-family:'Prompt'}
+
+  @media print{body{background:#fff;padding:0}.card{box-shadow:none;border-radius:0}}
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="head">
+      <div class="kicker">Platform Capabilities</div>
+      <h1>ครบทุกมิติที่องค์กรต้องการ</h1>
+      <p>6 ความสามารถหลักของแพลตฟอร์ม — ออกแบบเพื่อความปลอดภัยและการเติบโต</p>
+    </div>
+
+    <div class="matrix">
+      <div class="cap">
+        <div class="ic">🔐</div>
+        <h3>การกำกับดูแล</h3>
+        <div class="en">Governance &amp; Security</div>
+        <p>ทุกการเข้าถึงพิสูจน์ตัวตน จำกัดสิทธิ์ตามบทบาท และบันทึกร่องรอยครบ พร้อมตอบ audit</p>
+      </div>
+      <div class="cap">
+        <div class="ic">🔑</div>
+        <h3>บริหารการเข้าถึง</h3>
+        <div class="en">API Management</div>
+        <p>ออก ต่ออายุ และเพิกถอนสิทธิ์คู่ค้าได้ทันทีจากหน้าจอบริหารเดียว ควบคุมได้ตลอดเวลา</p>
+      </div>
+      <div class="cap">
+        <div class="ic">🏢</div>
+        <h3>แยกข้อมูลรายลูกค้า</h3>
+        <div class="en">Multi-Customer Isolation</div>
+        <p>ลูกค้าแต่ละรายเห็นเฉพาะข้อมูลของตนอย่างเด็ดขาด ไม่มีโอกาสปะปนข้ามราย</p>
+      </div>
+      <div class="cap">
+        <div class="ic">🛡️</div>
+        <h3>ปกป้องข้อมูลจริง</h3>
+        <div class="en">Production Safety</div>
+        <p>ออกแบบให้เป็นแบบอ่านอย่างเดียวโดยสมบูรณ์ ป้องกันการแก้ไขข้อมูลจริงโดยไม่ตั้งใจ</p>
+      </div>
+      <div class="cap">
+        <div class="ic">🤖</div>
+        <h3>เปิดใช้งานอัตโนมัติ</h3>
+        <div class="en">Self-Service Onboarding</div>
+        <p>คู่ค้าลงทะเบียนเอง เมื่ออนุมัติระบบเตรียมและเปิดบริการให้อัตโนมัติ ลดงานทำมือ</p>
+      </div>
+      <div class="cap">
+        <div class="ic">📊</div>
+        <h3>บริหารรวมศูนย์</h3>
+        <div class="en">Unified Platform</div>
+        <p>จัดการคู่ค้า เอกสารบริการ และการใช้งานจากศูนย์กลางเดียว เป็นมาตรฐานและมีประสิทธิภาพ</p>
+      </div>
+    </div>
+
+    <div class="foot">
+      <div class="tag">Built to <b>Secure &amp; Scale</b></div>
+      <div class="brand"><b>🌊 Wormsea Consulting</b><br>wormsea.com</div>
+    </div>
+  </div>
+</body>
+</html>

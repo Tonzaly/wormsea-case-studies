@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>M-Concrete API Gateway — Visual Portfolio Gallery</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;500;600;700;800&family=Sarabun:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{--navy:#0B2545;--navy2:#13325c;--teal:#1B998B;--gold:#C9A227;--muted:#6b7785}
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:#eef1f5;font-family:'Sarabun',sans-serif;color:#1a2433}
+
+  header{background:linear-gradient(135deg,var(--navy),var(--navy2));color:#fff;
+        padding:64px 24px 56px;text-align:center}
+  header .kicker{font-family:'Prompt';font-weight:600;letter-spacing:.2em;text-transform:uppercase;
+        font-size:14px;color:var(--gold)}
+  header h1{font-family:'Prompt';font-weight:800;font-size:40px;margin-top:12px}
+  header p{font-size:18px;color:#c2cfde;margin-top:12px;max-width:680px;margin-left:auto;margin-right:auto}
+  header .brand{margin-top:20px;font-family:'Prompt';font-weight:600;color:#fff}
+  header .brand span{color:var(--gold)}
+
+  .wrap{max-width:1180px;margin:0 auto;padding:48px 24px 80px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:28px}
+  .item{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 10px 30px rgba(11,37,69,.12);
+        transition:transform .15s, box-shadow .15s}
+  .item:hover{transform:translateY(-4px);box-shadow:0 18px 44px rgba(11,37,69,.2)}
+  .item a{display:block}
+  .item img{width:100%;display:block;border-bottom:1px solid #eef1f5;background:#f5f8fb}
+  .cap{padding:16px 20px}
+  .cap .no{font-family:'Prompt';font-weight:700;font-size:13px;color:var(--teal);letter-spacing:.05em}
+  .cap h3{font-family:'Prompt';font-weight:600;font-size:18px;color:var(--navy);margin-top:2px}
+  .cap p{font-size:14px;color:var(--muted);margin-top:4px}
+
+  .note{background:#fff;border-radius:16px;padding:26px 30px;margin-bottom:34px;
+        border-left:5px solid var(--gold);box-shadow:0 6px 20px rgba(11,37,69,.08)}
+  .note b{font-family:'Prompt';color:var(--navy)}
+  .note code{background:#f0f3f7;padding:2px 8px;border-radius:6px;font-size:13px}
+
+  footer{text-align:center;padding:40px 24px;color:var(--muted);font-size:14px}
+  footer b{font-family:'Prompt';color:var(--navy)}
+</style>
+</head>
+<body>
+  <header>
+    <div class="kicker">Visual Portfolio Gallery</div>
+    <h1>M-Concrete · Enterprise API Gateway</h1>
+    <p>ชุดภาพประกอบพอร์ตโฟลิโอระดับผู้บริหาร — คลิกแต่ละภาพเพื่อดูขนาดเต็ม</p>
+    <div class="brand">🌊 Wormsea <span>Consulting</span></div>
+  </header>
+
+  <div class="wrap">
+    <div class="note">
+      <b>วิธีใช้:</b> ภาพทั้งหมดอยู่ในโฟลเดอร์ <code>visual-png/</code> (ความละเอียด 2x · กว้าง 1080px)
+      เหมาะกับ LinkedIn carousel, แนบ proposal, หรือฝังในเว็บ —
+      หากต้องการสร้างใหม่ รัน <code>node tools/export-png.mjs</code>
+    </div>
+
+    <div class="grid">
+      <div class="item"><a href="visual-png/visual-2-executive-infographic.png" target="_blank">
+        <img src="visual-png/visual-2-executive-infographic.png" alt="Executive Summary">
+        <div class="cap"><div class="no">PRIORITY 1</div><h3>Executive Summary</h3>
+        <p>สรุปทั้งโครงการให้ CEO เข้าใจใน 60 วินาที</p></div></a></div>
+
+      <div class="item"><a href="visual-png/visual-1-before-after.png" target="_blank">
+        <img src="visual-png/visual-1-before-after.png" alt="Before vs After">
+        <div class="cap"><div class="no">PRIORITY 1</div><h3>Before vs After</h3>
+        <p>เปรียบเทียบก่อน/หลังการเปลี่ยนผ่าน 6 มิติ</p></div></a></div>
+
+      <div class="item"><a href="visual-png/visual-3-capability-matrix.png" target="_blank">
+        <img src="visual-png/visual-3-capability-matrix.png" alt="Capability Matrix">
+        <div class="cap"><div class="no">PRIORITY 1</div><h3>Capability Matrix</h3>
+        <p>6 ความสามารถหลักของแพลตฟอร์ม</p></div></a></div>
+
+      <div class="item"><a href="visual-png/visual-4-onboarding-flow.png" target="_blank">
+        <img src="visual-png/visual-4-onboarding-flow.png" alt="Onboarding Flow">
+        <div class="cap"><div class="no">PRIORITY 2</div><h3>Partner Onboarding Flow</h3>
+        <p>เปิดใช้งานคู่ค้า 5 ขั้นตอน — นาทีไม่ใช่วัน</p></div></a></div>
+
+      <div class="item"><a href="visual-png/visual-5-security-governance.png" target="_blank">
+        <img src="visual-png/visual-5-security-governance.png" alt="Security & Governance">
+        <div class="cap"><div class="no">PRIORITY 2</div><h3>Security &amp; Governance</h3>
+        <p>5 ชั้นป้องกัน + กรอบ ISO/IEC 27001</p></div></a></div>
+
+      <div class="item"><a href="visual-png/visual-6-project-timeline.png" target="_blank">
+        <img src="visual-png/visual-6-project-timeline.png" alt="Project Journey">
+        <div class="cap"><div class="no">PRIORITY 3</div><h3>Project Journey</h3>
+        <p>เส้นทางพัฒนา 5 เฟส จากแนวคิดสู่ส่งมอบ</p></div></a></div>
+
+      <div class="item"><a href="visual-png/visual-7-benefits-dashboard.png" target="_blank">
+        <img src="visual-png/visual-7-benefits-dashboard.png" alt="Benefits Dashboard">
+        <div class="cap"><div class="no">PRIORITY 3</div><h3>Benefits Dashboard</h3>
+        <p>คุณค่า 3 มิติ: ธุรกิจ · ปฏิบัติการ · เติบโต</p></div></a></div>
+    </div>
+  </div>
+
+  <footer>
+    <b>🌊 Wormsea Consulting</b> · wormsea.com · patchara.anugulsablert@gmail.com<br>
+    M-Concrete Enterprise API Gateway — Business Portfolio · 2026
+  </footer>
+</body>
+</html>

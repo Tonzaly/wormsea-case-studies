@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Security &amp; Governance — M-Concrete API Gateway</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;500;600;700;800&family=Sarabun:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{--navy:#0B2545;--navy2:#13325c;--teal:#1B998B;--gold:#C9A227;--ink:#1a2433;--muted:#6b7785}
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:#e9edf2;font-family:'Sarabun',sans-serif;display:flex;justify-content:center;padding:40px 16px}
+
+  /* CANVAS 1080×1350 */
+  .card{width:1080px;background:#fff;border-radius:28px;overflow:hidden;box-shadow:0 24px 70px rgba(11,37,69,.22)}
+
+  .head{background:linear-gradient(135deg,var(--navy),var(--navy2));color:#fff;padding:50px 56px 44px;text-align:center}
+  .head .kicker{font-family:'Prompt';font-weight:600;letter-spacing:.18em;text-transform:uppercase;font-size:15px;color:var(--gold)}
+  .head h1{font-family:'Prompt';font-weight:800;font-size:44px;margin-top:10px}
+  .head p{font-size:19px;color:#c2cfde;margin-top:12px}
+
+  .intro{padding:34px 56px 6px;text-align:center;color:var(--muted);font-size:17px}
+  .intro b{color:var(--navy)}
+
+  /* layered shield — 5 defensive layers */
+  .layers{padding:24px 56px 12px;display:flex;flex-direction:column;gap:14px}
+  .layer{display:grid;grid-template-columns:70px 1fr;align-items:center;gap:22px;border-radius:16px;
+        padding:20px 26px;color:#fff;position:relative}
+  .layer .ic{width:70px;height:70px;border-radius:18px;background:rgba(255,255,255,.16);display:grid;
+        place-items:center;font-size:32px}
+  .layer h3{font-family:'Prompt';font-weight:700;font-size:22px;margin-bottom:3px}
+  .layer p{font-size:16px;opacity:.92;line-height:1.45}
+  /* gradient depth: outer (lighter teal) -> inner (deep navy) */
+  .l1{background:#27a394}.l2{background:#1f8a9a}.l3{background:#1c6f8e}.l4{background:#154f76}.l5{background:var(--navy)}
+  .layer .step-tag{position:absolute;right:24px;top:18px;font-size:12px;font-weight:600;
+        letter-spacing:.1em;text-transform:uppercase;opacity:.7}
+
+  /* governance badges */
+  .gov{margin:18px 56px 0;background:#f5f8fb;border-radius:18px;padding:24px 28px}
+  .gov h4{font-family:'Prompt';font-weight:700;font-size:19px;color:var(--navy);margin-bottom:14px;
+        display:flex;align-items:center;gap:10px}
+  .gov h4::before{content:"";width:6px;height:22px;background:var(--gold);border-radius:3px}
+  .chips{display:flex;flex-wrap:wrap;gap:10px}
+  .chip{background:#fff;border:1.5px solid #dde5ee;border-radius:999px;padding:8px 18px;font-size:15px;
+        font-weight:600;color:var(--navy)}
+  .chip b{color:var(--teal)}
+
+  .foot{background:var(--navy);color:#fff;padding:28px 56px;display:flex;justify-content:space-between;
+        align-items:center;margin-top:26px}
+  .foot .tag{font-family:'Prompt';font-weight:700;font-size:21px}
+  .foot .tag b{color:var(--gold)}
+  .foot .brand{font-size:15px;color:#9fb0c4;text-align:right}
+  .foot .brand b{color:#fff;font-family:'Prompt'}
+
+  @media print{body{background:#fff;padding:0}.card{box-shadow:none;border-radius:0}}
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="head">
+      <div class="kicker">Security &amp; Governance</div>
+      <h1>ปลอดภัยทุกชั้น ตรวจสอบได้ทุกการเข้าถึง</h1>
+      <p>ความปลอดภัยถูกฝังตั้งแต่การออกแบบ ภายใต้กรอบ ISO/IEC 27001</p>
+    </div>
+
+    <div class="intro">การเข้าถึงข้อมูลต้องผ่าน <b>5 ชั้นป้องกัน</b> ก่อนถึงข้อมูลจริง — ป้องกันเป็นชั้น ๆ ไม่พึ่งจุดเดียว</div>
+
+    <div class="layers">
+      <div class="layer l1">
+        <div class="ic">🌐</div>
+        <div><h3>Network — การเชื่อมต่อ</h3><p>เข้ารหัสการเชื่อมต่อ (TLS) ป้องกันการดักจับข้อมูลระหว่างทาง</p></div>
+        <span class="step-tag">Layer 1</span>
+      </div>
+      <div class="layer l2">
+        <div class="ic">🪪</div>
+        <div><h3>Authentication — พิสูจน์ตัวตน</h3><p>ทุกคำขอต้องยืนยันตัวตนก่อนเข้าถึง ไม่มีการเข้าแบบไม่ระบุตัวตน</p></div>
+        <span class="step-tag">Layer 2</span>
+      </div>
+      <div class="layer l3">
+        <div class="ic">🔐</div>
+        <div><h3>Authorization — จำกัดสิทธิ์</h3><p>ให้สิทธิ์เท่าที่จำเป็น แยกตามบทบาทและรายลูกค้า (least-privilege)</p></div>
+        <span class="step-tag">Layer 3</span>
+      </div>
+      <div class="layer l4">
+        <div class="ic">🛡️</div>
+        <div><h3>Data Protection — ปกป้องข้อมูล</h3><p>อ่านอย่างเดียวโดยสมบูรณ์ ข้อมูลการผลิตจริงไม่ถูกแก้ไข</p></div>
+        <span class="step-tag">Layer 4</span>
+      </div>
+      <div class="layer l5">
+        <div class="ic">📹</div>
+        <div><h3>Auditability — ตรวจสอบย้อนหลัง</h3><p>บันทึกทุกการเข้าถึง รู้เสมอว่าใครเข้าถึงอะไร เมื่อใด</p></div>
+        <span class="step-tag">Layer 5</span>
+      </div>
+    </div>
+
+    <div class="gov">
+      <h4>การกำกับดูแล (Governance)</h4>
+      <div class="chips">
+        <span class="chip">📋 <b>ISO/IEC 27001</b> Aligned</span>
+        <span class="chip">🔄 Change Management</span>
+        <span class="chip">🗂️ Data Classification</span>
+        <span class="chip">🚨 Incident Response</span>
+        <span class="chip">📑 Audit Retention</span>
+      </div>
+    </div>
+
+    <div class="foot">
+      <div class="tag">Security <b>by Design</b></div>
+      <div class="brand"><b>🌊 Wormsea Consulting</b><br>wormsea.com</div>
+    </div>
+  </div>
+</body>
+</html>

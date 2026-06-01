@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Before vs After — M-Concrete API Gateway</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;500;600;700;800&family=Sarabun:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#0B2545; --teal:#1B998B; --gold:#C9A227;
+    --red:#C0392B; --red-soft:#FDEDEC; --green:#1E8449; --green-soft:#EAF7EF;
+    --ink:#1a2433; --muted:#6b7785;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:#e9edf2;font-family:'Sarabun',sans-serif;display:flex;justify-content:center;padding:40px 16px}
+
+  /* CANVAS — 1080×1350 (LinkedIn portrait 4:5). Screenshot this .card or Print→PDF */
+  .card{width:1080px;background:#fff;border-radius:28px;overflow:hidden;
+        box-shadow:0 24px 70px rgba(11,37,69,.22)}
+
+  .head{background:var(--navy);color:#fff;padding:48px 56px 40px;position:relative}
+  .head .kicker{font-family:'Prompt';font-weight:600;letter-spacing:.18em;
+        text-transform:uppercase;font-size:15px;color:var(--gold)}
+  .head h1{font-family:'Prompt';font-weight:800;font-size:46px;line-height:1.15;margin-top:10px}
+  .head p{font-size:19px;color:#b9c6d6;margin-top:12px;max-width:760px}
+
+  .grid{display:grid;grid-template-columns:1fr 1fr}
+  .col-head{padding:26px 40px;font-family:'Prompt';font-weight:700;font-size:26px;
+        display:flex;align-items:center;gap:12px;color:#fff}
+  .col-head.before{background:var(--red)}
+  .col-head.after{background:var(--green)}
+  .col-head .ic{font-size:30px}
+
+  .rows{display:contents}
+  .cell{padding:26px 40px;font-size:21px;font-weight:500;display:flex;align-items:center;
+        gap:14px;border-bottom:1px solid #eef1f5;min-height:92px}
+  .cell.before{background:var(--red-soft);color:#7d2820}
+  .cell.after{background:var(--green-soft);color:#15532f;font-weight:600}
+  .cell .dot{flex:0 0 auto;width:26px;height:26px;border-radius:50%;display:grid;
+        place-items:center;font-size:16px;color:#fff;font-weight:700}
+  .cell.before .dot{background:var(--red)}
+  .cell.after .dot{background:var(--green)}
+
+  .foot{background:var(--navy);color:#fff;padding:30px 56px;display:flex;
+        justify-content:space-between;align-items:center}
+  .foot .tag{font-family:'Prompt';font-weight:700;font-size:22px}
+  .foot .tag b{color:var(--gold)}
+  .foot .brand{font-size:15px;color:#9fb0c4;text-align:right}
+  .foot .brand b{color:#fff;font-family:'Prompt'}
+
+  @media print{body{background:#fff;padding:0}.card{box-shadow:none;border-radius:0}}
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="head">
+      <div class="kicker">Business Transformation</div>
+      <h1>จากความเสี่ยง สู่ความได้เปรียบ</h1>
+      <p>เปลี่ยนวิธีเปิดข้อมูลองค์กรสู่คู่ค้า — ปลอดภัยขึ้น เร็วขึ้น และควบคุมได้เต็มที่</p>
+    </div>
+
+    <div class="grid">
+      <div class="col-head before"><span class="ic">❌</span> เดิม — แบบที่เสี่ยง</div>
+      <div class="col-head after"><span class="ic">✅</span> ใหม่ — แบบที่ควบคุมได้</div>
+
+      <!-- 6 paired rows -->
+      <div class="cell before"><span class="dot">–</span> เข้าถึงข้อมูลตรง</div>
+      <div class="cell after"><span class="dot">✓</span> ผ่านประตูควบคุมเดียว</div>
+
+      <div class="cell before"><span class="dot">–</span> แชร์รหัสผ่านร่วมกัน</div>
+      <div class="cell after"><span class="dot">✓</span> พิสูจน์ตัวตนรายบุคคล</div>
+
+      <div class="cell before"><span class="dot">–</span> เปิดใช้งานคู่ค้าหลายวัน</div>
+      <div class="cell after"><span class="dot">✓</span> เปิดใช้งานเป็นนาที</div>
+
+      <div class="cell before"><span class="dot">–</span> ข้อมูลลูกค้าปะปนกัน</div>
+      <div class="cell after"><span class="dot">✓</span> แยกขาดรายลูกค้า</div>
+
+      <div class="cell before"><span class="dot">–</span> แก้ไขข้อมูลจริงได้</div>
+      <div class="cell after"><span class="dot">✓</span> อ่านอย่างเดียว ปลอดภัย</div>
+
+      <div class="cell before" style="border-bottom:none"><span class="dot">–</span> ไม่มีร่องรอยการตรวจสอบ</div>
+      <div class="cell after" style="border-bottom:none"><span class="dot">✓</span> บันทึกทุกการเข้าถึง</div>
+    </div>
+
+    <div class="foot">
+      <div class="tag">ผลลัพธ์: <b>ปลอดภัย · ตรวจสอบได้ · พร้อมเติบโต</b></div>
+      <div class="brand"><b>🌊 Wormsea Consulting</b><br>wormsea.com</div>
+    </div>
+  </div>
+</body>
+</html>

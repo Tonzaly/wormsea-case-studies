@@ -1,0 +1,11 @@
+# Node
+tools/node_modules/
+tools/package-lock.json
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Editor
+.vscode/
+*.tmp

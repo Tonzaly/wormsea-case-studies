@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Project Journey — M-Concrete API Gateway</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;500;600;700;800&family=Sarabun:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{--navy:#0B2545;--navy2:#13325c;--teal:#1B998B;--gold:#C9A227;--ink:#1a2433;--muted:#6b7785}
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:#e9edf2;font-family:'Sarabun',sans-serif;display:flex;justify-content:center;padding:40px 16px}
+
+  /* CANVAS 1080×1350 */
+  .card{width:1080px;background:#fff;border-radius:28px;overflow:hidden;box-shadow:0 24px 70px rgba(11,37,69,.22)}
+
+  .head{background:linear-gradient(135deg,var(--navy),var(--navy2));color:#fff;padding:50px 56px 44px;text-align:center}
+  .head .kicker{font-family:'Prompt';font-weight:600;letter-spacing:.18em;text-transform:uppercase;font-size:15px;color:var(--gold)}
+  .head h1{font-family:'Prompt';font-weight:800;font-size:44px;margin-top:10px}
+  .head p{font-size:19px;color:#c2cfde;margin-top:12px}
+
+  .tl{padding:54px 56px 20px;position:relative}
+  .tl::before{content:"";position:absolute;left:90px;top:70px;bottom:70px;width:3px;background:linear-gradient(var(--teal),#cfe6e2)}
+  .item{display:grid;grid-template-columns:68px 1fr;gap:32px;align-items:flex-start;margin-bottom:30px;position:relative}
+  .dot{width:68px;height:68px;border-radius:50%;background:#fff;border:4px solid var(--teal);display:grid;
+        place-items:center;font-size:28px;position:relative;z-index:1;box-shadow:0 6px 16px rgba(27,153,139,.25)}
+  .item:nth-child(2n) .dot{border-color:var(--gold)}
+  .content{background:#f5f8fb;border-radius:16px;padding:22px 26px;border-left:5px solid var(--teal)}
+  .item:nth-child(2n) .content{border-left-color:var(--gold)}
+  .phase{font-family:'Prompt';font-weight:600;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--teal)}
+  .item:nth-child(2n) .phase{color:var(--gold)}
+  .content h3{font-family:'Prompt';font-weight:700;font-size:22px;color:var(--navy);margin:3px 0 6px}
+  .content p{font-size:16px;color:var(--muted);line-height:1.5}
+
+  .note{font-size:12.5px;color:var(--muted);padding:0 56px 8px;text-align:center}
+
+  .foot{background:var(--navy);color:#fff;padding:28px 56px;display:flex;justify-content:space-between;
+        align-items:center;margin-top:16px}
+  .foot .tag{font-family:'Prompt';font-weight:700;font-size:21px}
+  .foot .tag b{color:var(--gold)}
+  .foot .brand{font-size:15px;color:#9fb0c4;text-align:right}
+  .foot .brand b{color:#fff;font-family:'Prompt'}
+
+  @media print{body{background:#fff;padding:0}.card{box-shadow:none;border-radius:0}}
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="head">
+      <div class="kicker">Project Journey</div>
+      <h1>จากแนวคิด สู่การส่งมอบจริง</h1>
+      <p>เส้นทางการพัฒนาแพลตฟอร์มแบบเป็นเฟส — ทุกขั้นยืนยันและทดสอบก่อนเดินหน้า</p>
+    </div>
+
+    <div class="tl">
+      <div class="item">
+        <div class="dot">🎯</div>
+        <div class="content">
+          <div class="phase">Phase 1 · Design</div>
+          <h3>ออกแบบบนหลักความปลอดภัย</h3>
+          <p>วางสถาปัตยกรรม "ประตูเดียว" และฝังความปลอดภัยตั้งแต่วันแรก ตามกรอบ ISO/IEC 27001</p>
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="dot">🧩</div>
+        <div class="content">
+          <div class="phase">Phase 2 · Architecture</div>
+          <h3>แยกระบบเป็นส่วนอิสระ</h3>
+          <p>แบ่งเป็นประตูควบคุม ศูนย์บริหารสิทธิ์ และบริการข้อมูล — แต่ละส่วนทำงานแยกกันเพื่อความมั่นคง</p>
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="dot">🚀</div>
+        <div class="content">
+          <div class="phase">Phase 3 · Delivery</div>
+          <h3>ส่งมอบขึ้นใช้งานจริง</h3>
+          <p>แพลตฟอร์มทำงานบนสภาพแวดล้อมจริงสำเร็จ พร้อมหน้าเอกสารบริการข้อมูลให้คู่ค้าอ้างอิง</p>
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="dot">🤝</div>
+        <div class="content">
+          <div class="phase">Phase 4 · First Partner</div>
+          <h3>คู่ค้ารายแรกขึ้นระบบ</h3>
+          <p>พิสูจน์ว่ากระบวนการเปิดใช้งานทำงานได้จริงตั้งแต่ต้นจนจบ ผ่านกระบวนการจริง</p>
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="dot">📈</div>
+        <div class="content">
+          <div class="phase">Phase 5 · Scale-Ready</div>
+          <h3>พร้อมต่อยอดและขยาย</h3>
+          <p>วางรากฐานการเปิดบริการข้อมูลแบบรวมศูนย์ พร้อมเพิ่มคู่ค้าและระบบงานใหม่ในอนาคต</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="note">* ลำดับเฟสสะท้อนเส้นทางการพัฒนาเชิงขั้นตอน มิใช่กำหนดการตามปฏิทิน</div>
+
+    <div class="foot">
+      <div class="tag">Delivered &amp; <b>Verified</b></div>
+      <div class="brand"><b>🌊 Wormsea Consulting</b><br>wormsea.com</div>
+    </div>
+  </div>
+</body>
+</html>

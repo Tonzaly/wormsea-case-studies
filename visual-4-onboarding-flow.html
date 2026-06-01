@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Partner Onboarding Flow — M-Concrete API Gateway</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;500;600;700;800&family=Sarabun:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{--navy:#0B2545;--navy2:#13325c;--teal:#1B998B;--gold:#C9A227;--ink:#1a2433;--muted:#6b7785}
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:#e9edf2;font-family:'Sarabun',sans-serif;display:flex;justify-content:center;padding:40px 16px}
+
+  /* CANVAS 1080×1350 */
+  .card{width:1080px;background:#fff;border-radius:28px;overflow:hidden;box-shadow:0 24px 70px rgba(11,37,69,.22)}
+
+  .head{background:linear-gradient(135deg,var(--navy),var(--navy2));color:#fff;padding:50px 56px 44px;text-align:center}
+  .head .kicker{font-family:'Prompt';font-weight:600;letter-spacing:.18em;text-transform:uppercase;font-size:15px;color:var(--gold)}
+  .head h1{font-family:'Prompt';font-weight:800;font-size:44px;margin-top:10px}
+  .head p{font-size:19px;color:#c2cfde;margin-top:12px}
+
+  .flow{padding:54px 56px 30px;display:flex;flex-direction:column;gap:0}
+  .step{display:grid;grid-template-columns:96px 1fr;gap:28px;align-items:flex-start;position:relative}
+  /* vertical connector */
+  .step:not(:last-child)::before{content:"";position:absolute;left:47px;top:96px;bottom:-22px;width:3px;
+        background:linear-gradient(var(--teal),#cfe6e2)}
+  .step .num{width:96px;height:96px;border-radius:24px;background:var(--navy);color:#fff;display:grid;
+        place-items:center;font-family:'Prompt';font-weight:800;font-size:34px;position:relative;z-index:1;
+        box-shadow:0 10px 24px rgba(11,37,69,.22)}
+  .step:nth-child(2n) .num{background:var(--teal)}
+  .step .body{padding-bottom:34px}
+  .step .body .ic{font-size:24px}
+  .step .body h3{font-family:'Prompt';font-weight:700;font-size:24px;color:var(--navy);margin:2px 0 6px;
+        display:flex;align-items:center;gap:10px}
+  .step .body p{font-size:17px;color:var(--muted);line-height:1.55;max-width:760px}
+  .step .body .badge{display:inline-block;margin-top:8px;font-size:13px;font-weight:600;color:var(--teal);
+        background:#e9f6f4;border-radius:999px;padding:4px 14px}
+
+  .result{margin:8px 56px 0;background:#EAF7EF;border:1.5px solid #b9e3c9;border-radius:18px;
+        padding:22px 28px;text-align:center}
+  .result b{font-family:'Prompt';color:#1E8449;font-size:21px}
+  .result span{display:block;color:#2c6e49;font-size:16px;margin-top:4px}
+
+  .foot{background:var(--navy);color:#fff;padding:28px 56px;display:flex;justify-content:space-between;
+        align-items:center;margin-top:30px}
+  .foot .tag{font-family:'Prompt';font-weight:700;font-size:21px}
+  .foot .tag b{color:var(--gold)}
+  .foot .brand{font-size:15px;color:#9fb0c4;text-align:right}
+  .foot .brand b{color:#fff;font-family:'Prompt'}
+
+  @media print{body{background:#fff;padding:0}.card{box-shadow:none;border-radius:0}}
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="head">
+      <div class="kicker">Partner Onboarding</div>
+      <h1>เปิดใช้งานคู่ค้า — เป็นนาที ไม่ใช่วัน</h1>
+      <p>จากลงทะเบียน สู่เชื่อมต่อใช้งานจริง ใน 5 ขั้นตอนที่ควบคุมได้ทุกจุด</p>
+    </div>
+
+    <div class="flow">
+      <div class="step">
+        <div class="num">1</div>
+        <div class="body">
+          <h3><span class="ic">📝</span> คู่ค้าลงทะเบียนเอง</h3>
+          <p>คู่ค้ากรอกข้อมูลและขอสิทธิ์เข้าถึงผ่านพอร์ทัลด้วยตนเอง ไม่ต้องประสานหลายฝ่าย</p>
+          <span class="badge">Self-Service</span>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="num">2</div>
+        <div class="body">
+          <h3><span class="ic">✅</span> ทีมงานอนุมัติ</h3>
+          <p>ผู้ดูแลตรวจสอบและอนุมัติคำขอจากหน้าจอบริหารเดียว ควบคุมว่าใครเข้าถึงข้อมูลใด</p>
+          <span class="badge">Controlled Access</span>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="num">3</div>
+        <div class="body">
+          <h3><span class="ic">🤖</span> ระบบเตรียมให้อัตโนมัติ</h3>
+          <p>เมื่ออนุมัติ ระบบจัดเตรียมสภาพแวดล้อมเฉพาะลูกค้ารายนั้นให้โดยอัตโนมัติ ลดงานทำมือ</p>
+          <span class="badge">Auto-Provisioning</span>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="num">4</div>
+        <div class="body">
+          <h3><span class="ic">🔑</span> ออกกุญแจการเข้าถึง</h3>
+          <p>ออก API Key ให้คู่ค้าใช้เชื่อมต่อ พร้อมจำกัดสิทธิ์และพร้อมเพิกถอนได้ทุกเมื่อ</p>
+          <span class="badge">Secure Key Issuance</span>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="num">5</div>
+        <div class="body">
+          <h3><span class="ic">🔗</span> เชื่อมต่อใช้งานจริง</h3>
+          <p>คู่ค้าเริ่มเรียกข้อมูลผ่านประตูควบคุม — ทุกการเข้าถึงพิสูจน์ตัวตนและถูกบันทึก</p>
+          <span class="badge">Audited &amp; Read-Only</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="result">
+      <b>ผลลัพธ์: เปิดบริการคู่ค้าใหม่ได้รวดเร็ว เป็นมาตรฐาน และปลอดภัย</b>
+      <span>ลดงานทำมือ · ลดความผิดพลาด · ควบคุมได้ตลอดเส้นทาง</span>
+    </div>
+
+    <div class="foot">
+      <div class="tag">Onboarding ที่ <b>เร็วและควบคุมได้</b></div>
+      <div class="brand"><b>🌊 Wormsea Consulting</b><br>wormsea.com</div>
+    </div>
+  </div>
+</body>
+</html>
